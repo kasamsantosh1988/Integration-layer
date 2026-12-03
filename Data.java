@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.xerago.rsa.dto.goodsandpassengercaryying.response;
+package com.xerago.rsa.dto.privatecar.response;
 
 import java.util.List;
 
@@ -30,11 +30,12 @@ public class Data extends Person{
 	private String city;
 	private String cityCode;
 	private String zone;
-	private String vgcZone;
 	private String district;
 	private String pincode;
 
 	private ModelIdvResult modelProperty;
+	
+	private String regionCode;
 
 	public String getAgentId() {
 		return agentId;
@@ -188,12 +189,14 @@ public class Data extends Person{
 		this.modelProperty = modelProperty;
 	}
 
-	public String getVgcZone() {
-		return vgcZone;
+	public String getRegionCode() {
+		return regionCode;
 	}
 
-	public void setVgcZone(String vgcZone) {
-		this.vgcZone = vgcZone;
+	public void setRegionCode(String regionCode) {
+		this.regionCode = regionCode;
 	}
+
+	
 	
 }

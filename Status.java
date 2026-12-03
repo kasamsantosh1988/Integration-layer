@@ -1,4 +1,4 @@
-package com.xerago.rsa.dto.goodsandpassengercaryying.response;
+package com.xerago.rsa.dto.privatecar.response;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 

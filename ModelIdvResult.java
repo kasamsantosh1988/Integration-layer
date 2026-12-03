@@ -1,10 +1,11 @@
-package com.xerago.rsa.dto.goodsandpassengercaryying.response;
+package com.xerago.rsa.dto.privatecar.response;
 
 public class ModelIdvResult{
 
 	private String modelId;
 	private String modelCode;
 	private String modelName;
+	private String makeName;
 	private String engineCapacity;
 	private String bodyType;
 	private String fuelType;
@@ -12,20 +13,21 @@ public class ModelIdvResult{
 	private String seatingCapacity;
 	private String addonCoverageValue;
 	private Long idv;
+	private long listPrice;
+	private long chasisVal;
 	private Long idvDepreciationForYear2;
 	private Long idvDepreciationForYear3;
 	private String businessStatus;
 	private Long vehicleAgeforyear2;
 	private Long vehicleAgeforyear3;
-	private String minEngineCapacity;
-	private String maxEngineCapacity;
 	private String serviceModelCode;
 	private String calculatedModelCode;
 	private String highEndModel;
-	private float vehicleWeight;
+	private String importedVehicle;
 	private Long oldChassisValue;
 	private Long oldListPrice;
-	private Long oldIdv; 
+	private Long oldIdv;
+	
 	
 	public String getModelId() {
 		return modelId;
@@ -44,6 +46,12 @@ public class ModelIdvResult{
 	}
 	public void setModelName(String modelName) {
 		this.modelName = modelName;
+	}
+	public String getMakeName() {
+		return makeName;
+	}
+	public void setMakeName(String makeName) {
+		this.makeName = makeName;
 	}
 	public String getEngineCapacity() {
 		return engineCapacity;
@@ -117,18 +125,6 @@ public class ModelIdvResult{
 	public void setVehicleAgeforyear3(Long vehicleAgeforyear3) {
 		this.vehicleAgeforyear3 = vehicleAgeforyear3;
 	}
-	public String getMinEngineCapacity() {
-		return minEngineCapacity;
-	}
-	public void setMinEngineCapacity(String minEngineCapacity) {
-		this.minEngineCapacity = minEngineCapacity;
-	}
-	public String getMaxEngineCapacity() {
-		return maxEngineCapacity;
-	}
-	public void setMaxEngineCapacity(String maxEngineCapacity) {
-		this.maxEngineCapacity = maxEngineCapacity;
-	}
 	public String getServiceModelCode() {
 		return serviceModelCode;
 	}
@@ -141,12 +137,30 @@ public class ModelIdvResult{
 	public void setCalculatedModelCode(String calculatedModelCode) {
 		this.calculatedModelCode = calculatedModelCode;
 	}
-
-	public float getVehicleWeight() {
-		return vehicleWeight;
+	public String getHighEndModel() {
+		return highEndModel;
 	}
-	public void setVehicleWeight(float vehicleWeight) {
-		this.vehicleWeight = vehicleWeight;
+	public void setHighEndModel(String highEndModel) {
+		this.highEndModel = highEndModel;
+	}
+	public String getImportedVehicle() {
+		return importedVehicle;
+	}
+	public void setImportedVehicle(String importedVehicle) {
+		this.importedVehicle = importedVehicle;
+	}
+	
+	public long getChasisVal() {
+		return chasisVal;
+	}
+	public void setChasisVal(long chasisVal) {
+		this.chasisVal = chasisVal;
+	}
+	public long getListPrice() {
+		return listPrice;
+	}
+	public void setListPrice(long listPrice) {
+		this.listPrice = listPrice;
 	}
 	public Long getOldChassisValue() {
 		return oldChassisValue;
@@ -166,12 +180,4 @@ public class ModelIdvResult{
 	public void setOldIdv(Long oldIdv) {
 		this.oldIdv = oldIdv;
 	}
-	public String getHighEndModel() {
-		return highEndModel;
-	}
-	public void setHighEndModel(String highEndModel) {
-		this.highEndModel = highEndModel;
-	}
-	
 }
-

@@ -1,11 +1,14 @@
-package com.xerago.rsa.dto.goodsandpassengercaryying.response;
+package com.xerago.rsa.dto.privatecar.response;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 
-@JsonPropertyOrder({ "nilDepSelected", "windShieldSelected", "lossOfIncomeSelected", "emiProtectorSelected",
-		"nilDepMessage", "windShieldMessage", "lossOfIncomeMessage", "emiProtectorMessage", "addonMessage",
-		"addonInfo" })
+@JsonPropertyOrder({ "nilDepSelected", "windShieldSelected", "lossOfBaggageSelected", "keyReplacementSelected",
+	"engineProtectorSelected", "vehicleReplacementSelected", "tyreCoverSelected", "ncbProtectorSelected","hybridElectricCarShieldSelected", "consumableCoverSelected", "payAsYouDriveMessage",
+	"roadTaxSelected", "spareCarSelected", "roadSideAssistanceSelected","directableDiscountSelected","payAsYouDriveSelected", "evProtectionSelected", "emergencyMedicalExpensesCoverSelected", "nilDepMessage", "windShieldMessage",
+	"lossOfBaggageMessage", "keyReplacementMessage", "engineProtectorMessage", "vehicleReplacementMessage", "hybridElectricCarShieldMessage", "consumableCoverMessage",
+	"tyreCoverMessage", "ncbProtectorMessage", "roadTaxMessage", "spareCarMessage", "roadSideAssistanceMessage","directableDiscountMessage", "evProtectionMessage", "emergencyMedicalExpensesCoverMessage",
+	"addonMessage", "addonInfo" })
 public class SelectedAddons {
 
 	@JsonProperty("nilDepSelected")
@@ -14,11 +17,32 @@ public class SelectedAddons {
 	@JsonProperty("windShieldSelected")
 	private String windShieldSelected;
 
-	@JsonProperty("lossOfIncomeSelected")
-	private String lossOfIncomeSelected;
+	@JsonProperty("roadSideAssistanceSelected")
+	private String roadSideAssistanceSelected;
 
-	@JsonProperty("emiProtectorSelected")
-	private String emiProtectorSelected;
+	@JsonProperty("lossOfBaggageSelected")
+	private String lossOfBaggageSelected;
+
+	@JsonProperty("keyReplacementSelected")
+	private String keyReplacementSelected;
+
+	@JsonProperty("engineProtectorSelected")
+	private String engineProtectorSelected;
+
+	@JsonProperty("vehicleReplacementSelected")
+	private String vehicleReplacementSelected;
+
+	@JsonProperty("TYRE_COVER_SELECTED")
+	private String tyreCoverSelected;
+
+	@JsonProperty("ncbProtectorSelected")
+	private String ncbProtectorSelected;
+
+	@JsonProperty("roadTaxSelected")
+	private String roadTaxSelected;
+
+	@JsonProperty("spareCarSelected")
+	private String spareCarSelected;
 
 	@JsonProperty("nilDepMessage")
 	private String nilDepMessage;
@@ -26,17 +50,74 @@ public class SelectedAddons {
 	@JsonProperty("windShieldMessage")
 	private String windShieldMessage;
 
-	@JsonProperty("lossOfIncomeMessage")
-	private String lossOfIncomeMessage;
+	@JsonProperty("roadSideAssistanceMessage")
+	private String roadSideAssistanceMessage;
 
-	@JsonProperty("emiProtectorMessage")
-	private String emiProtectorMessage;
+	@JsonProperty("lossOfBaggageMessage")
+	private String lossOfBaggageMessage;
+
+	@JsonProperty("keyReplacementMessage")
+	private String keyReplacementMessage;
+
+	@JsonProperty("engineProtectorMessage")
+	private String engineProtectorMessage;
+
+	@JsonProperty("vehicleReplacementMessage")
+	private String vehicleReplacementMessage;
+
+	@JsonProperty("tyreCoverMessage")
+	private String tyreCoverMessage;
+
+	@JsonProperty("ncbProtectorMessage")
+	private String ncbProtectorMessage;
+
+	@JsonProperty("roadTaxMessage")
+	private String roadTaxMessage;
+
+	@JsonProperty("spareCarMessage")
+	private String spareCarMessage;
 
 	@JsonProperty("addonMessage")
 	private String addonMessage;
 
 	@JsonProperty("addonInfo")
 	private String addonInfo;
+
+	@JsonProperty("directableDiscountMessage")
+	private String directableDiscountMessage;
+
+	@JsonProperty("directableDiscountSelected")
+	private String directableDiscountSelected;
+
+	@JsonProperty("payAsYouDriveSelected")
+	private String payAsYouDriveSelected;
+
+	@JsonProperty("payAsYouDriveMessage")
+	private String payAsYouDriveMessage;
+
+	@JsonProperty("hybridElectricCarShieldSelected")
+	private String hybridElectricCarShieldSelected;
+
+	@JsonProperty("hybridElectricCarShieldMessage")
+	private String hybridElectricCarShieldMessage;
+
+	@JsonProperty("consumableCoverSelected")
+	private String consumableCoverSelected;
+
+	@JsonProperty("consumableCoverMessage")
+	private String consumableCoverMessage;
+
+	@JsonProperty("evProtectionSelected")
+	private String evProtectionSelected;
+
+	@JsonProperty("evProtectionMessage")
+	private String evProtectionMessage;
+
+	@JsonProperty("emergencyMedicalExpensesCoverSelected")
+	private String emergencyMedicalExpensesCoverSelected;
+
+	@JsonProperty("emergencyMedicalExpensesCoverMessage")
+	private String emergencyMedicalExpensesCoverMessage;
 
 	public String getNilDepSelected() {
 		return nilDepSelected;
@@ -52,6 +133,70 @@ public class SelectedAddons {
 
 	public void setWindShieldSelected(String windShieldSelected) {
 		this.windShieldSelected = windShieldSelected;
+	}
+
+	public String getLossOfBaggageSelected() {
+		return lossOfBaggageSelected;
+	}
+
+	public void setLossOfBaggageSelected(String lossOfBaggageSelected) {
+		this.lossOfBaggageSelected = lossOfBaggageSelected;
+	}
+
+	public String getKeyReplacementSelected() {
+		return keyReplacementSelected;
+	}
+
+	public void setKeyReplacementSelected(String keyReplacementSelected) {
+		this.keyReplacementSelected = keyReplacementSelected;
+	}
+
+	public String getEngineProtectorSelected() {
+		return engineProtectorSelected;
+	}
+
+	public void setEngineProtectorSelected(String engineProtectorSelected) {
+		this.engineProtectorSelected = engineProtectorSelected;
+	}
+
+	public String getVehicleReplacementSelected() {
+		return vehicleReplacementSelected;
+	}
+
+	public void setVehicleReplacementSelected(String vehicleReplacementSelected) {
+		this.vehicleReplacementSelected = vehicleReplacementSelected;
+	}
+
+	public String getTyreCoverSelected() {
+		return tyreCoverSelected;
+	}
+
+	public void setTyreCoverSelected(String tyreCoverSelected) {
+		this.tyreCoverSelected = tyreCoverSelected;
+	}
+
+	public String getNcbProtectorSelected() {
+		return ncbProtectorSelected;
+	}
+
+	public void setNcbProtectorSelected(String ncbProtectorSelected) {
+		this.ncbProtectorSelected = ncbProtectorSelected;
+	}
+
+	public String getRoadTaxSelected() {
+		return roadTaxSelected;
+	}
+
+	public void setRoadTaxSelected(String roadTaxSelected) {
+		this.roadTaxSelected = roadTaxSelected;
+	}
+
+	public String getSpareCarSelected() {
+		return spareCarSelected;
+	}
+
+	public void setSpareCarSelected(String spareCarSelected) {
+		this.spareCarSelected = spareCarSelected;
 	}
 
 	public String getAddonMessage() {
@@ -70,6 +215,14 @@ public class SelectedAddons {
 		this.addonInfo = addonInfo;
 	}
 
+	public String getRoadSideAssistanceSelected() {
+		return roadSideAssistanceSelected;
+	}
+
+	public void setRoadSideAssistanceSelected(String roadSideAssistanceSelected) {
+		this.roadSideAssistanceSelected = roadSideAssistanceSelected;
+	}
+
 	public String getNilDepMessage() {
 		return nilDepMessage;
 	}
@@ -86,37 +239,172 @@ public class SelectedAddons {
 		this.windShieldMessage = windShieldMessage;
 	}
 
-	public String getLossOfIncomeSelected() {
-		return lossOfIncomeSelected;
+	public String getRoadSideAssistanceMessage() {
+		return roadSideAssistanceMessage;
 	}
 
-	public void setLossOfIncomeSelected(String lossOfIncomeSelected) {
-		this.lossOfIncomeSelected = lossOfIncomeSelected;
+	public void setRoadSideAssistanceMessage(String roadSideAssistanceMessage) {
+		this.roadSideAssistanceMessage = roadSideAssistanceMessage;
 	}
 
-	public String getEmiProtectorSelected() {
-		return emiProtectorSelected;
+	public String getLossOfBaggageMessage() {
+		return lossOfBaggageMessage;
 	}
 
-	public void setEmiProtectorSelected(String emiProtectorSelected) {
-		this.emiProtectorSelected = emiProtectorSelected;
+	public void setLossOfBaggageMessage(String lossOfBaggageMessage) {
+		this.lossOfBaggageMessage = lossOfBaggageMessage;
 	}
 
-	public String getLossOfIncomeMessage() {
-		return lossOfIncomeMessage;
+	public String getKeyReplacementMessage() {
+		return keyReplacementMessage;
 	}
 
-	public void setLossOfIncomeMessage(String lossOfIncomeMessage) {
-		this.lossOfIncomeMessage = lossOfIncomeMessage;
+	public void setKeyReplacementMessage(String keyReplacementMessage) {
+		this.keyReplacementMessage = keyReplacementMessage;
 	}
 
-	public String getEmiProtectorMessage() {
-		return emiProtectorMessage;
+	public String getEngineProtectorMessage() {
+		return engineProtectorMessage;
 	}
 
-	public void setEmiProtectorMessage(String emiProtectorMessage) {
-		this.emiProtectorMessage = emiProtectorMessage;
+	public void setEngineProtectorMessage(String engineProtectorMessage) {
+		this.engineProtectorMessage = engineProtectorMessage;
 	}
 
+	public String getVehicleReplacementMessage() {
+		return vehicleReplacementMessage;
+	}
+
+	public void setVehicleReplacementMessage(String vehicleReplacementMessage) {
+		this.vehicleReplacementMessage = vehicleReplacementMessage;
+	}
+
+	public String getTyreCoverMessage() {
+		return tyreCoverMessage;
+	}
+
+	public void setTyreCoverMessage(String tyreCoverMessage) {
+		this.tyreCoverMessage = tyreCoverMessage;
+	}
+
+	public String getNcbProtectorMessage() {
+		return ncbProtectorMessage;
+	}
+
+	public void setNcbProtectorMessage(String ncbProtectorMessage) {
+		this.ncbProtectorMessage = ncbProtectorMessage;
+	}
+
+	public String getRoadTaxMessage() {
+		return roadTaxMessage;
+	}
+
+	public void setRoadTaxMessage(String roadTaxMessage) {
+		this.roadTaxMessage = roadTaxMessage;
+	}
+
+	public String getSpareCarMessage() {
+		return spareCarMessage;
+	}
+
+	public void setSpareCarMessage(String spareCarMessage) {
+		this.spareCarMessage = spareCarMessage;
+	}
+
+	public String getDirectableDiscountMessage() {
+		return directableDiscountMessage;
+	}
+
+	public void setDirectableDiscountMessage(String directableDiscountMessage) {
+		this.directableDiscountMessage = directableDiscountMessage;
+	}
+
+	public String getDirectableDiscountSelected() {
+		return directableDiscountSelected;
+	}
+
+	public void setDirectableDiscountSelected(String directableDiscountSelected) {
+		this.directableDiscountSelected = directableDiscountSelected;
+	}
+
+	public String getPayAsYouDriveSelected() {
+		return payAsYouDriveSelected;
+	}
+
+	public void setPayAsYouDriveSelected(String payAsYouDriveSelected) {
+		this.payAsYouDriveSelected = payAsYouDriveSelected;
+	}
+
+	public String getPayAsYouDriveMessage() {
+		return payAsYouDriveMessage;
+	}
+
+	public void setPayAsYouDriveMessage(String payAsYouDriveMessage) {
+		this.payAsYouDriveMessage = payAsYouDriveMessage;
+	}
+
+	public String getHybridElectricCarShieldSelected() {
+		return hybridElectricCarShieldSelected;
+	}
+
+	public void setHybridElectricCarShieldSelected(String hybridElectricCarShieldSelected) {
+		this.hybridElectricCarShieldSelected = hybridElectricCarShieldSelected;
+	}
+
+	public String getHybridElectricCarShieldMessage() {
+		return hybridElectricCarShieldMessage;
+	}
+
+	public void setHybridElectricCarShieldMessage(String hybridElectricCarShieldMessage) {
+		this.hybridElectricCarShieldMessage = hybridElectricCarShieldMessage;
+	}
+
+	public String getConsumableCoverSelected() {
+		return consumableCoverSelected;
+	}
+
+	public void setConsumableCoverSelected(String consumableCoverSelected) {
+		this.consumableCoverSelected = consumableCoverSelected;
+	}
+
+	public String getConsumableCoverMessage() {
+		return consumableCoverMessage;
+	}
+
+	public void setConsumableCoverMessage(String consumableCoverMessage) {
+		this.consumableCoverMessage = consumableCoverMessage;
+	}
+
+	public String getEvProtectionSelected() {
+		return evProtectionSelected;
+	}
+
+	public void setEvProtectionSelected(String evProtectionSelected) {
+		this.evProtectionSelected = evProtectionSelected;
+	}
+
+	public String getEvProtectionMessage() {
+		return evProtectionMessage;
+	}
+
+	public void setEvProtectionMessage(String evProtectionMessage) {
+		this.evProtectionMessage = evProtectionMessage;
+	}
+
+	public String getEmergencyMedicalExpensesCoverSelected() {
+		return emergencyMedicalExpensesCoverSelected;
+	}
+
+	public String getEmergencyMedicalExpensesCoverMessage() {
+		return emergencyMedicalExpensesCoverMessage;
+	}
+
+	public void setEmergencyMedicalExpensesCoverSelected(String emergencyMedicalExpensesCoverSelected) {
+		this.emergencyMedicalExpensesCoverSelected = emergencyMedicalExpensesCoverSelected;
+	}
+
+	public void setEmergencyMedicalExpensesCoverMessage(String emergencyMedicalExpensesCoverMessage) {
+		this.emergencyMedicalExpensesCoverMessage = emergencyMedicalExpensesCoverMessage;
+	}
 
 }
